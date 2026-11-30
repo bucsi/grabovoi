@@ -1,0 +1,14 @@
+[tasks.start]
+run = "gleam run -m lustre/dev start"
+description = "Start the Lustre development server"
+
+[tasks.build]
+run = "bash scripts/build-pages.sh"
+description = "Build the static GitHub Pages site"
+
+[tools]
+bun = "latest"
+erlang = "latest"
+gleam = "latest"
+node = "latest"
+rebar = "latest"
